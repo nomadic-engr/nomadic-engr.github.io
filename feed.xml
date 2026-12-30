@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>nomadic.engr</title>
+<link>https://nomadic-engr.github.io/blog/</link>
+<atom:link href="https://nomadic-engr.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Travel stories, everyday life in Thailand and research on renewable energy in the Philippines by Ian Benitez.</description>
+<language>en</language>
+
+<item>
+  <title>What can we grow under solar panels?</title>
+  <link>https://nomadic-engr.github.io/blog/research-updates/agrivoltaics-philippines/</link>
+  <guid isPermaLink="true">https://nomadic-engr.github.io/blog/research-updates/agrivoltaics-philippines/</guid>
+  <category>Research Updates</category>
+  <description>Agrivoltaics for solar photovoltaic expansion in the Philippines: a national-scale screening of land suitability, crop compatibility, and policy landscape</description>
+</item>
+
+<item>
+  <title>Forecasting sunshine from one town to the next</title>
+  <link>https://nomadic-engr.github.io/blog/research-updates/solar-forecasting/</link>
+  <guid isPermaLink="true">https://nomadic-engr.github.io/blog/research-updates/solar-forecasting/</guid>
+  <category>Research Updates</category>
+  <description>Challenges and Opportunities on Spatio-Temporal Forecasting for Solar Irradiance</description>
+</item>
+
+<item>
+  <title>Pairing solar power with biogas in rural Bangladesh</title>
+  <link>https://nomadic-engr.github.io/blog/research-updates/hybrid-energy/</link>
+  <guid isPermaLink="true">https://nomadic-engr.github.io/blog/research-updates/hybrid-energy/</guid>
+  <category>Research Updates</category>
+  <description>Enhancing energy security through optimization of hybrid energy systems with improved reliability and sustainability</description>
+</item>
+
+<item>
+  <title>What cameras add to energy monitoring</title>
+  <link>https://nomadic-engr.github.io/blog/research-updates/energy-management/</link>
+  <guid isPermaLink="true">https://nomadic-engr.github.io/blog/research-updates/energy-management/</guid>
+  <category>Research Updates</category>
+  <description>Smart Energy Management with IoT and Vision-Based Systems</description>
+</item>
+
+<item>
+  <title>Keeping rescue equipment running after a disaster</title>
+  <link>https://nomadic-engr.github.io/blog/research-updates/disaster-recovery/</link>
+  <guid isPermaLink="true">https://nomadic-engr.github.io/blog/research-updates/disaster-recovery/</guid>
+  <category>Research Updates</category>
+  <description>Vision-Driven Disaster Recovery: IoT, Robotics, and Resilient Energy Systems</description>
+</item>
+
+<item>
+  <title>Preparing Asia’s power grids for extreme weather</title>
+  <link>https://nomadic-engr.github.io/blog/research-updates/resilient-grids/</link>
+  <guid isPermaLink="true">https://nomadic-engr.github.io/blog/research-updates/resilient-grids/</guid>
+  <category>Research Updates</category>
+  <description>Policy and Technological Synergies for Climate-Resilient Power Systems in Asia</description>
+</item>
+
+<item>
+  <title>Finding room for renewable energy in the Philippines</title>
+  <link>https://nomadic-engr.github.io/blog/research-updates/renewable-siting/</link>
+  <guid isPermaLink="true">https://nomadic-engr.github.io/blog/research-updates/renewable-siting/</guid>
+  <category>Research Updates</category>
+  <description>A multi-stakeholder assessment of the implications of non-energy policies on renewable energy development in the Philippines</description>
+</item>
+
+<item>
+  <title>Zambales: A Quick Beach Escape</title>
+  <link>https://nomadic-engr.github.io/blog/travel/zambales/</link>
+  <guid isPermaLink="true">https://nomadic-engr.github.io/blog/travel/zambales/</guid>
+  <category>Travel</category>
+  <description>Zambales: A Quick Beach Escape · nomadic.engr travel archive, Philippines</description>
+</item>
+
+<item>
+  <title>ANTIQUE: Malumpati Cold Spring and Kawa Bath</title>
+  <link>https://nomadic-engr.github.io/blog/travel/antique/</link>
+  <guid isPermaLink="true">https://nomadic-engr.github.io/blog/travel/antique/</guid>
+  <category>Travel</category>
+  <description>ANTIQUE: Malumpati Cold Spring and Kawa Bath · nomadic.engr travel archive, Philippines</description>
+</item>
+
+<item>
+  <title>AKLAN: Hinugtan Beach, the Hidden Paradise</title>
+  <link>https://nomadic-engr.github.io/blog/travel/aklan/</link>
+  <guid isPermaLink="true">https://nomadic-engr.github.io/blog/travel/aklan/</guid>
+  <category>Travel</category>
+  <description>AKLAN: Hinugtan Beach, the Hidden Paradise · nomadic.engr travel archive, Philippines</description>
+</item>
+
+<item>
+  <title>ILOILO: Old Mansions and Churches</title>
+  <link>https://nomadic-engr.github.io/blog/travel/iloilo/</link>
+  <guid isPermaLink="true">https://nomadic-engr.github.io/blog/travel/iloilo/</guid>
+  <category>Travel</category>
+  <description>ILOILO: Old Mansions and Churches · nomadic.engr travel archive, Philippines</description>
+</item>
+
+<item>
+  <title>BACOLOD: The Ruins</title>
+  <link>https://nomadic-engr.github.io/blog/travel/bacolod/</link>
+  <guid isPermaLink="true">https://nomadic-engr.github.io/blog/travel/bacolod/</guid>
+  <category>Travel</category>
+  <description>BACOLOD: The Ruins · nomadic.engr travel archive, Philippines</description>
+</item>
+
+<item>
+  <title>GUIMARAS: Island of the Sweetest Mangoes in the Philippines</title>
+  <link>https://nomadic-engr.github.io/blog/travel/guimaras/</link>
+  <guid isPermaLink="true">https://nomadic-engr.github.io/blog/travel/guimaras/</guid>
+  <category>Travel</category>
+  <description>GUIMARAS: Island of the Sweetest Mangoes in the Philippines · nomadic.engr travel archive, Philippines</description>
+</item>
+
+<item>
+  <title>NEGROS OCCIDENTAL: Lakawon Island, the Boracay of Negros</title>
+  <link>https://nomadic-engr.github.io/blog/travel/lakawon-island/</link>
+  <guid isPermaLink="true">https://nomadic-engr.github.io/blog/travel/lakawon-island/</guid>
+  <category>Travel</category>
+  <description>NEGROS OCCIDENTAL: Lakawon Island, the Boracay of Negros · nomadic.engr travel archive, Philippines</description>
+</item>
+
+</channel>
+</rss>
